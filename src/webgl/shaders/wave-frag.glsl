@@ -50,10 +50,10 @@ float cnoise(vec2 P) {
   float n11 = dot(g11, vec2(fx.w, fy.w));
   vec2 fade_xy = fade(Pf.xy);
   vec2 n_x = mix(vec2(n00, n01), vec2(n10, n11), fade_xy.x);
-  return 2.5 * mix(n_x.x, n_x.y, fade_xy.y);
+  return 1.8 * mix(n_x.x, n_x.y, fade_xy.y);
 }
 
-const int OCTAVES = 6;
+const int OCTAVES = 4;
 
 float fbm(vec2 p) {
   float value = 0.0;

@@ -5,7 +5,7 @@ import { bindQuad, u } from "./gl-helpers.js";
  */
 export const state = {
   waveSpeed: 0.012,
-  waveFrequency: 4,
+  waveFrequency: 10,
   waveAmplitude: 0.3,
   waveColor: [0.5, 0.5, 0.5],
   colorNum: 4,
